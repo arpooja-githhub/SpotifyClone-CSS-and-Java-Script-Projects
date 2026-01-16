@@ -1,0 +1,44 @@
+*{
+  margin:0px;
+  padding:0px;
+}
+.panel{
+  height:50px;
+  background-color: #222f3d;
+  display:flex;
+  color:white;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 10px;
+}
+.panel-ops p{
+  display:inline;
+  margin-left: 80px;
+}
+.panel-ops:hover{
+  font-size: 1rem;
+}
+.panel-ops{
+  width:72%;
+  font-size: 0.9rem;
+}
+.panel-deals{
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.panel-all{
+  display: flex;
+  align-items: start;
+}
+
+.hero-section{
+  background-image: url("bg3.jpg");
+  
+  height:800px;
+  width: 100%;
+  background-size: cover;
+  display:flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
